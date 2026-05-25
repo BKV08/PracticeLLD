@@ -19,14 +19,13 @@ public class Threads {
           t4.start();
 
 
-
-        System.out.println("Hello World " + Thread.currentThread().getName());
-        System.out.println("Hello World " + Thread.currentThread().getName());
-        System.out.println("Hello World " + Thread.currentThread().getName());
-        System.out.println("Hello World " + Thread.currentThread().getName());
-        System.out.println("Hello World " + Thread.currentThread().getName());
-        System.out.println("Hello World " + Thread.currentThread().getName());
-        System.out.println("Hello World " + Thread.currentThread().getName());
+        System.out.println("Hello World printed" + Thread.currentThread().getName());
+        System.out.println("Hello World printed" + Thread.currentThread().getName());
+        System.out.println("Hello World printed " + Thread.currentThread().getName());
+        System.out.println("Hello World printed" + Thread.currentThread().getName());
+        System.out.println("Hello World printed" + Thread.currentThread().getName());
+        System.out.println("Hello World printed" + Thread.currentThread().getName());
+        System.out.println("Hello World printed" + Thread.currentThread().getName());
 
 
     }
