@@ -6,6 +6,7 @@ public class Threads {
     {
 
         System.out.println(Thread.currentThread().getName());
+        System.out.println(Thread.currentThread().getName());
         HelloPrinter hlp = new HelloPrinter();
 
         Thread t1 = new Thread(hlp);
